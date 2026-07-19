@@ -1,0 +1,15 @@
+packages:
+  - .
+
+allowBuilds:
+  esbuild: true
+
+overrides:
+  '@babel/core': 7.28.5
+  '@babel/traverse': 7.29.0
+  '@babel/types': 7.29.0
+  framer-motion: 12.36.0
+  motion-dom: 12.36.0
+  motion-utils: 12.36.0
+  rollup: 4.55.1
+  sucrase: 3.35.0
